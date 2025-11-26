@@ -1,0 +1,28 @@
+# Vim/Neovim Plugin Directories
+.vim/plugged/
+.config/nvim/plugged/
+
+# Vim swap files
+*.swp
+*.swo
+*~
+
+# Vim view and session files
+.vim/view/
+.vim/sessions/
+
+# Neovim data
+.local/share/nvim/
+
+# CoC data
+.config/coc/
+
+# Backup files
+*.backup
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Vim undo history
+.vim/undodir/
